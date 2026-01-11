@@ -1,0 +1,22 @@
+{
+    "adherents": [
+        {
+            "actif": true,
+            "dateInscription": 1768163695,
+            "email": "nethania@gmail.com",
+            "id": "ADH1",
+            "nom": "Konan",
+            "prenom": "Nethania",
+            "telephone": "0799603921"
+        }
+    ],
+    "compteurs": {
+        "adherents": 1,
+        "emprunts": 0,
+        "livres": 0
+    },
+    "emprunts": [
+    ],
+    "livres": [
+    ]
+}

@@ -5,7 +5,8 @@
 #include <ctime>
 
 using namespace std;
-class Adherent{
+
+class Adherent {
 private:
     string id;
     string nom;
@@ -17,8 +18,9 @@ private:
 
 public:
     Adherent();
-    Adherent(string nom,string prenom,string email,string telephone);
+    Adherent(string nom, string prenom, string email, string telephone);
 
+    // Getters
     string getId() const;
     string getNom() const;
     string getPrenom() const;
@@ -27,16 +29,17 @@ public:
     time_t getDateInscription() const;
     bool isActif() const;
 
-
+    // Setters
     void setId(const string& id);
     void setNom(const string& nom);
     void setPrenom(const string& prenom);
     void setEmail(const string& email);
     void setTelephone(const string& telephone);
+    void setDateInscription(time_t date);  // NOUVEAU
     void setActif(bool actif);
 
-    void afficher() const;
     void desabonner();
-
+    void afficher() const;
 };
+
 #endif // ADHERENT_H

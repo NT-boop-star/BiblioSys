@@ -28,6 +28,21 @@ bool Emprunt::isRetourne() const { return retourne; }
 void Emprunt::setId(const string& id) { this->id = id; }
 void Emprunt::setIdAdherent(const string& idAdherent) { this->idAdherent = idAdherent; }
 void Emprunt::setIdLivre(const string& idLivre) { this->idLivre = idLivre; }
+void Emprunt::setDateEmprunt(time_t date) {
+    this->dateEmprunt = date;
+}
+
+void Emprunt::setDateRetourPrevu(time_t date) {
+    this->dateRetourPrevu = date;
+}
+
+void Emprunt::setDateRetourEffectif(time_t date) {
+    this->dateRetourEffectif = date;
+}
+
+void Emprunt::setRetourne(bool retourne) {
+    this->retourne = retourne;
+}
 
 void Emprunt::marquerRetourne() {
     retourne = true;

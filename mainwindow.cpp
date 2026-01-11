@@ -6,13 +6,23 @@
 #include <QFormLayout>
 #include <QScrollArea>
 
+// Dans mainwindow.cpp - REMPLACEZ le constructeur par celui-ci
+
 MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
     biblio = new Bibliotheque();
+
+    // Utiliser JSON au lieu de SQLite
+    if (!biblio->initialiserDB("bibliotheque.json")) {
+        QMessageBox::critical(this, "Erreur",
+                              "Impossible d'ouvrir le fichier de données JSON!");
+    } else {
+        qDebug() << "✅ Base de données JSON chargée avec succès!";
+    }
+
     setupUI();
     appliquerStyleModerne();
     afficherAccueil();
 }
-
 MainWindow::~MainWindow() {
     delete biblio;
 }

@@ -30,6 +30,9 @@ void Adherent::setPrenom(const string& prenom) { this->prenom = prenom; }
 void Adherent::setEmail(const string& email) { this->email = email; }
 void Adherent::setTelephone(const string& telephone) { this->telephone = telephone; }
 void Adherent::setActif(bool actif) { this->actif = actif; }
+void Adherent::setDateInscription(time_t date) {
+    this->dateInscription = date;
+}
 
 void Adherent::desabonner() {
     actif = false;
